@@ -9,8 +9,9 @@ Plaza is two parts:
 
 - **This server.** It reads your budget, serves the board as a web page (a
   kitchen iPad makes a good kiosk), and is the server for the iPhone app.
-- **Plaza for iPhone**, on the App Store: the board, Home Screen and Lock
-  Screen widgets, and notifications. It connects to any Plaza server.
+- **Plaza for iPhone**, on the [App Store](https://apps.apple.com/app/id6840379538):
+  the board, Home Screen and Lock Screen widgets, and notifications. It
+  connects to any Plaza server.
 
 The boundary is kept in the server, not the stylesheet: a browser or phone
 only ever gets category names, amounts left (never below $0), the month's
